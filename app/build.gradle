@@ -1,0 +1,19 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'dev.timewarp'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'dev.timewarp'
+        minSdk 26
+        targetSdk 28
+        versionCode 1
+        versionName '0.1.0-experimental'
+    }
+}
+
+dependencies {
+    // LSPosed / Xposed legacy API. This is a framework module, not a standalone booster.
+    compileOnly 'de.robv.android.xposed:api:82'
+}
